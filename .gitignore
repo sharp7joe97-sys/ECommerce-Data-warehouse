@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Python environments
+.venv*/
+venv/
+
+# Local datasets and generated data
+data/raw/
+data/processed/
+
+# IDE settings
+.vscode/
+
+# Airflow local runtime files
+airflow/logs/
+airflow/airflow.db*
+airflow/airflow.cfg
+airflow/simple_auth_manager_passwords.json.generated

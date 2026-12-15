@@ -1,0 +1,17 @@
+version: 2
+
+sources:
+  - name: ecommerce_raw
+    description: Raw Olist e-commerce data stored in PostgreSQL.
+    schema: public
+
+    tables:
+      - name: customers
+      - name: products
+      - name: sellers
+      - name: orders
+      - name: order_items
+      - name: payments
+      - name: reviews
+      - name: geolocation
+      - name: category_translation

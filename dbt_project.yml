@@ -1,0 +1,24 @@
+name: ecommerce_warehouse
+version: '1.0.0'
+config-version: 2
+
+profile: ecommerce_warehouse
+
+model-paths: ["dbt/models"]
+analysis-paths: ["dbt/analyses"]
+test-paths: ["dbt/tests"]
+seed-paths: ["dbt/seeds"]
+macro-paths: ["dbt/macros"]
+snapshot-paths: ["dbt/snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  ecommerce_warehouse:
+    staging:
+      +materialized: view
+    marts:
+      +schema: dbt_marts
+      +materialized: table
